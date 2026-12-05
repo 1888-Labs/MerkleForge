@@ -1,0 +1,1 @@
+var e=async()=>JSON.stringify(await(await fetch(`/MerkleForge/assets/search-index-5148b8588431.json`)).json());export{e as getSearchIndex};
